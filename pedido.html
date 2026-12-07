@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi pedido · Mera Hesed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Gilda+Display&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="pedido">
+<div id="cabecera"></div>
+<main class="contenedor" style="padding-top:28px;padding-bottom:80px;display:flex;flex-direction:column;gap:28px">
+  <nav class="miga" aria-label="Ruta"><a href="index.html">Inicio</a> / Mi pedido</nav>
+  <div class="fila-titulo" style="margin:0">
+    <h1 class="fd" style="font-size:clamp(34px,4vw,56px);color:var(--teal)">Mi pedido</h1>
+    <button type="button" class="enlace" id="vaciar">Vaciar pedido</button>
+  </div>
+
+  <div class="vacio" id="pedido-vacio" hidden>
+    <strong style="font-size:18px">Tu pedido está vacío</strong>
+    <span style="color:var(--gris)">Elige tus diseños en el catálogo y toca «Agregar a mi pedido».</span>
+    <a class="btn btn-teal btn-chico" href="catalogo.html">Ver catálogo</a>
+  </div>
+
+  <div class="pedido" id="pedido-lleno" hidden>
+    <section class="pedido-lista" aria-label="Prendas del pedido">
+      <ul class="lineas" id="lineas"></ul>
+    </section>
+    <aside class="pedido-lado">
+      <section class="formulario" aria-label="Tus datos">
+        <h2 style="font-size:17px;font-weight:600">Tus datos para el pedido</h2>
+        <label>Nombre<input type="text" id="dato-nombre" autocomplete="name" placeholder="Ej.: Ana Torres"></label>
+        <label>Distrito o ciudad de entrega<input type="text" id="dato-lugar" placeholder="Ej.: San Juan de Lurigancho"></label>
+        <label>Comentario (opcional)<input type="text" id="dato-nota" placeholder="Ej.: es para regalo"></label>
+      </section>
+      <div class="resumen">
+        <div><span id="resumen-cant"></span><strong>Total por confirmar</strong></div>
+        <span>El precio final y el envío te los confirmamos por WhatsApp. Pagas con Yape, Plin o transferencia.</span>
+      </div>
+      <div class="mensaje">
+        <span class="mensaje-titulo">Mensaje que enviarás por WhatsApp</span>
+        <div class="burbuja" id="vista-mensaje" aria-live="polite"></div>
+      </div>
+      <a class="btn btn-teal" id="enviar" href="#" target="_blank" rel="noopener" style="min-height:56px;font-size:16px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9.2 8.3c.3-.4.9-.4 1.1.1l.6 1.4c.1.3 0 .6-.2.8l-.5.5a6 6 0 0 0 2.7 2.7l.5-.5c.2-.2.5-.3.8-.2l1.4.6c.5.2.5.8.1 1.1-.7.7-1.7 1-2.7.5a9.4 9.4 0 0 1-4.3-4.3c-.5-1-.2-2 .5-2.7z"/></svg>Enviar pedido por WhatsApp</a>
+    </aside>
+  </div>
+</main>
+<div id="pie"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

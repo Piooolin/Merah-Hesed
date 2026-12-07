@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Producto · Mera Hesed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Gilda+Display&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="producto">
+<div id="cabecera"></div>
+<main class="contenedor" style="padding-top:24px;padding-bottom:80px;display:flex;flex-direction:column;gap:24px">
+  <nav class="miga" aria-label="Ruta"><a href="index.html">Inicio</a> / <a href="catalogo.html">Catálogo</a> / <span id="miga"></span></nav>
+  <div class="producto">
+    <div class="galeria">
+      <img class="foto-principal" id="foto" src="assets/img/el-vive.jpg" alt="">
+      <div class="miniaturas" id="miniaturas"></div>
+    </div>
+    <div class="ficha">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span class="ft" id="tipo" style="color:var(--teal)"></span>
+        <h1 class="fd" id="nombre"></h1>
+        <span class="ficha-precio" id="precio"></span>
+        <p id="descripcion" style="font-size:16px;line-height:1.6;color:var(--gris-oscuro)"></p>
+      </div>
+      <div class="grupo" id="grupo-color" role="group" aria-label="Color">
+        <span class="grupo-titulo">Color: <span id="color-elegido"></span></span>
+        <div class="opciones" id="colores"></div>
+      </div>
+      <div class="grupo" role="group" aria-label="Talla">
+        <span class="grupo-titulo">Talla: <span id="talla-elegida"></span></span>
+        <div class="opciones" id="tallas" style="gap:10px;padding:0"></div>
+      </div>
+      <div class="grupo">
+        <span class="grupo-titulo">Cantidad</span>
+        <div class="cantidad">
+          <button type="button" id="menos" aria-label="Quitar uno">−</button>
+          <output id="cantidad" aria-live="polite">1</output>
+          <button type="button" id="mas" aria-label="Agregar uno">+</button>
+        </div>
+      </div>
+      <div class="mensaje">
+        <span class="mensaje-titulo">Mensaje que enviarás por WhatsApp</span>
+        <div class="burbuja" id="vista-mensaje" aria-live="polite"></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-teal" id="pedir" href="#" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9.2 8.3c.3-.4.9-.4 1.1.1l.6 1.4c.1.3 0 .6-.2.8l-.5.5a6 6 0 0 0 2.7 2.7l.5-.5c.2-.2.5-.3.8-.2l1.4.6c.5.2.5.8.1 1.1-.7.7-1.7 1-2.7.5a9.4 9.4 0 0 1-4.3-4.3c-.5-1-.2-2 .5-2.7z"/></svg>Pedir por WhatsApp</a>
+        <button type="button" class="btn btn-borde" id="agregar">Agregar a mi pedido</button>
+      </div>
+      <ul class="lista-check">
+        <li>✓ Pago con Yape, Plin o transferencia</li>
+        <li>✓ Envía tu comprobante por WhatsApp al 916 474 552</li>
+        <li>✓ Envíos y entregas: por confirmar</li>
+      </ul>
+    </div>
+  </div>
+</main>
+<section style="background:var(--fondo)">
+  <div class="contenedor seccion">
+    <div class="titulo-seccion" style="margin-bottom:28px"><h2 class="fd" style="font-size:clamp(28px,3vw,40px)">También te puede gustar</h2><span class="ft">Catálogo 2026</span></div>
+    <div class="grilla" id="relacionados"></div>
+  </div>
+</section>
+<div id="pie"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
